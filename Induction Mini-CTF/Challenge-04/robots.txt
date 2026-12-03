@@ -1,0 +1,7 @@
+# COEP CyberCell Mini CTF - Crawler Directives
+# Notice: Search engine crawlers and automated bots must respect the following rules.
+
+User-agent: *
+Disallow: /s3cr3t-vault-7f3a/
+Disallow: /mini-ctf/s3cr3t-vault-7f3a/
+Disallow: ./s3cr3t-vault-7f3a/
