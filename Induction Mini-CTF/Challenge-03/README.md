@@ -5,10 +5,8 @@
 
 - Event: COEP CyberCell Mini-CTF
 - Challenge Name: Picture Perfect
-- Category:
-- Difficulty:
-- Points:
-- Status:
+- Category: FORENSICS
+- Status: Solved
 
 ## 2. Problem Statement
 
